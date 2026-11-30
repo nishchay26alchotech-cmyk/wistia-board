@@ -15,7 +15,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 20400905002,
+    "used": 21225878822,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-16T23:59:59Z"
@@ -57,13 +57,13 @@
  },
  {
   "label": "vjtechlabb",
-  "videos": 7,
-  "synced": "2026-11-28T13:23:16.118Z",
+  "videos": 8,
+  "synced": "2026-11-30T10:05:18.895Z",
   "account": {
    "id": 2431721,
    "url": "https://vjtechlabb.wistia.com",
    "name": "vjtechlabb",
-   "mediaCount": 6,
+   "mediaCount": 7,
    "videoLimit": null,
    "projectCount": 2,
    "channelCount": 0
@@ -71,16 +71,16 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 49074749169,
+    "used": 50449844243,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-12T23:59:59Z"
    },
    "storage": {
-    "used": 1202969186,
+    "used": 1540764246,
     "limit": 25000000000
    },
-   "media": 6
+   "media": 7
   }
  },
  {
@@ -127,7 +127,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 341919084,
+    "used": 623525678,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-27T23:59:59Z"
@@ -211,7 +211,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 4637302311,
+    "used": 4884182971,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-17T23:59:59Z"
@@ -239,7 +239,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 11652787958,
+    "used": 12254255021,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-09T23:59:59Z"
