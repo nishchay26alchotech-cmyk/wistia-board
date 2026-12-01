@@ -15,7 +15,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 21225878822,
+    "used": 22026933634,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-16T23:59:59Z"
@@ -43,7 +43,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 6030112,
+    "used": 12697192,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-06T23:59:59Z"
@@ -71,7 +71,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 50449844243,
+    "used": 65176121667,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-12T23:59:59Z"
@@ -99,7 +99,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 0,
+    "used": 139536804,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-30T23:59:59Z"
@@ -127,7 +127,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 623525678,
+    "used": 786469116,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-27T23:59:59Z"
@@ -155,7 +155,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 0,
+    "used": 14648562,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-30T23:59:59Z"
@@ -211,7 +211,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 4884182971,
+    "used": 5210695755,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-17T23:59:59Z"
@@ -225,13 +225,13 @@
  },
  {
   "label": "zevora.work",
-  "videos": 33,
-  "synced": "2026-11-30T23:29:46.054Z",
+  "videos": 34,
+  "synced": "2026-12-01T12:02:07.804Z",
   "account": {
    "id": 2418945,
    "url": "https://zevora-work.wistia.com",
    "name": "zevora-work",
-   "mediaCount": 32,
+   "mediaCount": 33,
    "videoLimit": null,
    "projectCount": 2,
    "channelCount": 0
@@ -239,16 +239,16 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 12254255021,
+    "used": 12895467519,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-09T23:59:59Z"
    },
    "storage": {
-    "used": 5511990173,
+    "used": 5587360095,
     "limit": 25000000000
    },
-   "media": 32
+   "media": 33
   }
  }
 ]
