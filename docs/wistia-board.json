@@ -1,5 +1,20 @@
 [
  {
+  "id": "hzup5kqrpa",
+  "name": "SongPay AI Logo Reveal",
+  "created": 1796386177000,
+  "updated": 1796386245000,
+  "duration": 12.0333,
+  "type": "Video",
+  "desc": "",
+  "account": "ClicksBotz_gituservijay",
+  "project": "ClicksBotz_gituservijay · Untitled Folder",
+  "plays": 0,
+  "loads": 0,
+  "hours": 0,
+  "err": ""
+ },
+ {
   "id": "m1a73hvo2w",
   "name": "ExpertVerseAI-JV-final",
   "created": 1796114017000,
@@ -9,9 +24,9 @@
   "desc": "",
   "account": "zevora.work",
   "project": "zevora.work · Teaser",
-  "plays": 66,
-  "loads": 63,
-  "hours": 0.74,
+  "plays": 76,
+  "loads": 71,
+  "hours": 0.76,
   "err": ""
  },
  {
@@ -24,8 +39,8 @@
   "desc": "",
   "account": "zevora.work",
   "project": "zevora.work · Demo",
-  "plays": 15,
-  "loads": 185,
+  "plays": 16,
+  "loads": 203,
   "hours": 0.8,
   "err": ""
  },
@@ -39,9 +54,9 @@
   "desc": "",
   "account": "vjtechlabb",
   "project": "vjtechlabb · VSL",
-  "plays": 2519,
-  "loads": 2730,
-  "hours": 31.13,
+  "plays": 2559,
+  "loads": 2778,
+  "hours": 31.67,
   "err": ""
  },
  {
@@ -54,9 +69,9 @@
   "desc": "",
   "account": "vjtechlabb",
   "project": "vjtechlabb · Demo",
-  "plays": 241,
-  "loads": 3587,
-  "hours": 7.63,
+  "plays": 247,
+  "loads": 3643,
+  "hours": 7.87,
   "err": ""
  },
  {
@@ -69,9 +84,9 @@
   "desc": "",
   "account": "vjtechlabb",
   "project": "vjtechlabb · Logo Reveal",
-  "plays": 491,
-  "loads": 467,
-  "hours": 0.55,
+  "plays": 492,
+  "loads": 468,
+  "hours": 0.56,
   "err": ""
  },
  {
@@ -84,9 +99,9 @@
   "desc": "",
   "account": "dannie.ade626",
   "project": "dannie.ade626 · VSL",
-  "plays": 627,
-  "loads": 693,
-  "hours": 11.24,
+  "plays": 632,
+  "loads": 698,
+  "hours": 11.4,
   "err": ""
  },
  {
@@ -100,7 +115,7 @@
   "account": "dannie.ade626",
   "project": "dannie.ade626 · Demo",
   "plays": 98,
-  "loads": 1182,
+  "loads": 1187,
   "hours": 2.75,
   "err": ""
  },
@@ -145,7 +160,7 @@
   "account": "vjtechlabb",
   "project": "vjtechlabb · Demo",
   "plays": 219,
-  "loads": 2304,
+  "loads": 2308,
   "hours": 6.94,
   "err": ""
  },
@@ -159,9 +174,9 @@
   "desc": "",
   "account": "vjtechlabb",
   "project": "vjtechlabb · VSL",
-  "plays": 1784,
-  "loads": 1996,
-  "hours": 30.69,
+  "plays": 1789,
+  "loads": 2001,
+  "hours": 30.78,
   "err": ""
  },
  {
@@ -181,17 +196,17 @@
  },
  {
   "id": "n15q6yn46m",
-  "name": "vsl video royalty02",
+  "name": "Royalty Shelf VSL",
   "created": 1794488217000,
-  "updated": 1794488317000,
+  "updated": 1796386160000,
   "duration": 174.841,
   "type": "Video",
   "desc": "",
   "account": "ClicksBotz_gituservijay",
   "project": "ClicksBotz_gituservijay · Untitled Folder",
-  "plays": 1032,
-  "loads": 1151,
-  "hours": 13.3,
+  "plays": 1293,
+  "loads": 1434,
+  "hours": 15.46,
   "err": ""
  },
  {
@@ -204,8 +219,8 @@
   "desc": "",
   "account": "ClicksBotz_gituservijay",
   "project": "ClicksBotz_gituservijay · Untitled Folder",
-  "plays": 121,
-  "loads": 2235,
+  "plays": 122,
+  "loads": 2512,
   "hours": 4.3,
   "err": ""
  },
@@ -220,7 +235,7 @@
   "account": "loveneetrajj",
   "project": "loveneetrajj · Demo",
   "plays": 240,
-  "loads": 2442,
+  "loads": 2446,
   "hours": 8.52,
   "err": ""
  },
@@ -250,7 +265,7 @@
   "account": "velora1211",
   "project": "velora1211 · Velora's first folder",
   "plays": 591,
-  "loads": 5362,
+  "loads": 5364,
   "hours": 20.95,
   "err": ""
  },
@@ -310,7 +325,7 @@
   "account": "velora1211",
   "project": "velora1211 · Velora's first folder",
   "plays": 319,
-  "loads": 402,
+  "loads": 403,
   "hours": 13.82,
   "err": ""
  },
@@ -324,9 +339,9 @@
   "desc": "",
   "account": "velora1211",
   "project": "velora1211 · Velora's first folder",
-  "plays": 455,
-  "loads": 519,
-  "hours": 6.18,
+  "plays": 456,
+  "loads": 521,
+  "hours": 6.19,
   "err": ""
  },
  {
@@ -340,7 +355,7 @@
   "account": "velora1211",
   "project": "velora1211 · Velora's first folder",
   "plays": 84,
-  "loads": 1040,
+  "loads": 1044,
   "hours": 3.33,
   "err": ""
  },
@@ -354,9 +369,9 @@
   "desc": "",
   "account": "velora1211",
   "project": "velora1211 · Velora's first folder",
-  "plays": 260,
-  "loads": 340,
-  "hours": 2.25,
+  "plays": 262,
+  "loads": 343,
+  "hours": 2.28,
   "err": ""
  },
  {
@@ -385,7 +400,7 @@
   "account": "velora1211",
   "project": "velora1211 · Velora's first folder",
   "plays": 702,
-  "loads": 834,
+  "loads": 836,
   "hours": 8.49,
   "err": ""
  },
@@ -400,7 +415,7 @@
   "account": "velora1211",
   "project": "velora1211 · Velora's first folder",
   "plays": 106,
-  "loads": 1254,
+  "loads": 1260,
   "hours": 1.34,
   "err": ""
  },
@@ -550,7 +565,7 @@
   "account": "zevora.work",
   "project": "zevora.work · Demo",
   "plays": 135,
-  "loads": 3759,
+  "loads": 3760,
   "hours": 6.8,
   "err": ""
  },
@@ -654,8 +669,8 @@
   "desc": "",
   "account": "zevora.work",
   "project": "zevora.work · Zevora's first folder",
-  "plays": 919,
-  "loads": 974,
+  "plays": 920,
+  "loads": 975,
   "hours": 1.44,
   "err": ""
  },
@@ -669,9 +684,9 @@
   "desc": "",
   "account": "zevora.work",
   "project": "zevora.work · Zevora's first folder",
-  "plays": 2266,
-  "loads": 2391,
-  "hours": 12.09,
+  "plays": 2268,
+  "loads": 2393,
+  "hours": 12.11,
   "err": ""
  },
  {
@@ -685,7 +700,7 @@
   "account": "zevora.work",
   "project": "zevora.work · Teaser",
   "plays": 346,
-  "loads": 385,
+  "loads": 386,
   "hours": 34.39,
   "err": ""
  },
@@ -775,7 +790,7 @@
   "account": "zevora.work",
   "project": "zevora.work · Demo",
   "plays": 2,
-  "loads": 110,
+  "loads": 112,
   "hours": 0.08,
   "err": ""
  },
@@ -790,7 +805,7 @@
   "account": "zevora.work",
   "project": "zevora.work · Demo",
   "plays": 6,
-  "loads": 172,
+  "loads": 173,
   "hours": 0.14,
   "err": ""
  },
@@ -804,9 +819,9 @@
   "desc": "",
   "account": "zevora.work",
   "project": "zevora.work · Logo Reveal",
-  "plays": 65,
-  "loads": 70,
-  "hours": 0.09,
+  "plays": 66,
+  "loads": 71,
+  "hours": 0.1,
   "err": ""
  },
  {
@@ -819,8 +834,8 @@
   "desc": "",
   "account": "zevora.work",
   "project": "zevora.work · VSL",
-  "plays": 140,
-  "loads": 163,
+  "plays": 141,
+  "loads": 164,
   "hours": 1.84,
   "err": ""
  },
@@ -849,9 +864,9 @@
   "desc": "",
   "account": "zevora.work",
   "project": "zevora.work · VSL",
-  "plays": 1964,
-  "loads": 2045,
-  "hours": 18.14,
+  "plays": 1967,
+  "loads": 2048,
+  "hours": 18.15,
   "err": ""
  },
  {
@@ -940,7 +955,7 @@
   "account": "zevora.work",
   "project": "zevora.work · Demo",
   "plays": 32,
-  "loads": 561,
+  "loads": 562,
   "hours": 0.39,
   "err": ""
  },
@@ -1029,8 +1044,8 @@
   "desc": "",
   "account": "velora1211",
   "project": "velora1211 · Velora's first folder",
-  "plays": 1995,
-  "loads": 2197,
+  "plays": 1998,
+  "loads": 2201,
   "hours": 31.33,
   "err": ""
  },
@@ -1044,8 +1059,8 @@
   "desc": "",
   "account": "velora1211",
   "project": "velora1211 · Director AI",
-  "plays": 96,
-  "loads": 113,
+  "plays": 97,
+  "loads": 114,
   "hours": 0.79,
   "err": ""
  },
@@ -1090,7 +1105,7 @@
   "account": "velora1211",
   "project": "velora1211 · Velora's first folder",
   "plays": 389,
-  "loads": 3523,
+  "loads": 3524,
   "hours": 5.2,
   "err": ""
  },
@@ -1150,7 +1165,7 @@
   "account": "velora1211",
   "project": "velora1211 · Velora's first folder",
   "plays": 2954,
-  "loads": 3251,
+  "loads": 3252,
   "hours": 45.53,
   "err": ""
  },
@@ -1209,9 +1224,9 @@
   "desc": "",
   "account": "velora1211",
   "project": "velora1211 · Velora's first folder",
-  "plays": 2424,
-  "loads": 2666,
-  "hours": 23.57,
+  "plays": 2426,
+  "loads": 2668,
+  "hours": 23.6,
   "err": ""
  },
  {
@@ -1239,8 +1254,8 @@
   "desc": "",
   "account": "velora1211",
   "project": "velora1211 · Velora's first folder",
-  "plays": 247,
-  "loads": 271,
+  "plays": 248,
+  "loads": 272,
   "hours": 0.21,
   "err": ""
  },
@@ -1270,7 +1285,7 @@
   "account": "velora1211",
   "project": "velora1211 · Velora's first folder",
   "plays": 226,
-  "loads": 3540,
+  "loads": 3545,
   "hours": 8.48,
   "err": ""
  },
@@ -1360,7 +1375,7 @@
   "account": "velora1211",
   "project": "velora1211 · Velora's first folder",
   "plays": 906,
-  "loads": 10350,
+  "loads": 10353,
   "hours": 19.7,
   "err": ""
  },
@@ -1375,7 +1390,7 @@
   "account": "velora1211",
   "project": "velora1211 · Velora's Uploads",
   "plays": 142,
-  "loads": 2805,
+  "loads": 2806,
   "hours": 3.25,
   "err": ""
  },
@@ -1434,8 +1449,8 @@
   "desc": "",
   "account": "velora1211",
   "project": "velora1211 · Velora's first folder",
-  "plays": 2997,
-  "loads": 3317,
+  "plays": 2998,
+  "loads": 3318,
   "hours": 48.9,
   "err": ""
  },
@@ -1464,9 +1479,9 @@
   "desc": "",
   "account": "velora1211",
   "project": "velora1211 · Velora's first folder",
-  "plays": 2188,
-  "loads": 2301,
-  "hours": 30.21,
+  "plays": 2189,
+  "loads": 2302,
+  "hours": 30.26,
   "err": ""
  },
  {
@@ -1480,7 +1495,7 @@
   "account": "velora1211",
   "project": "velora1211 · Velora's first folder",
   "plays": 341,
-  "loads": 3299,
+  "loads": 3301,
   "hours": 12.79,
   "err": ""
  },
@@ -1584,9 +1599,9 @@
   "desc": "",
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
-  "plays": 4354,
-  "loads": 5126,
-  "hours": 76.95,
+  "plays": 4355,
+  "loads": 5127,
+  "hours": 77,
   "err": ""
  },
  {
@@ -1705,7 +1720,7 @@
   "account": "velora1211",
   "project": "velora1211 · AdAstra Studio",
   "plays": 46,
-  "loads": 1752,
+  "loads": 1755,
   "hours": 3.21,
   "err": ""
  },
@@ -1719,9 +1734,9 @@
   "desc": "",
   "account": "velora1211",
   "project": "velora1211 · Velora's first folder",
-  "plays": 1317,
-  "loads": 1441,
-  "hours": 18.51,
+  "plays": 1319,
+  "loads": 1443,
+  "hours": 18.6,
   "err": ""
  },
  {
@@ -1765,7 +1780,7 @@
   "account": "velora1211",
   "project": "velora1211 · AdAstra Studio",
   "plays": 424,
-  "loads": 3394,
+  "loads": 3396,
   "hours": 74.61,
   "err": ""
  },
@@ -1899,8 +1914,8 @@
   "desc": "",
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
-  "plays": 1956,
-  "loads": 2168,
+  "plays": 1958,
+  "loads": 2171,
   "hours": 15.7,
   "err": ""
  },
@@ -1915,7 +1930,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 208,
-  "loads": 3586,
+  "loads": 3587,
   "hours": 6.42,
   "err": ""
  },
@@ -1945,7 +1960,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 32,
-  "loads": 4773,
+  "loads": 4774,
   "hours": 0.13,
   "err": ""
  },
@@ -1960,7 +1975,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 40,
-  "loads": 4794,
+  "loads": 4795,
   "hours": 0.15,
   "err": ""
  },
@@ -1975,7 +1990,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 37,
-  "loads": 4777,
+  "loads": 4778,
   "hours": 0.12,
   "err": ""
  },
@@ -1990,7 +2005,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 38,
-  "loads": 4787,
+  "loads": 4788,
   "hours": 0.29,
   "err": ""
  },
@@ -2005,7 +2020,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 32,
-  "loads": 4779,
+  "loads": 4780,
   "hours": 0.11,
   "err": ""
  },
@@ -2020,7 +2035,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 47,
-  "loads": 4779,
+  "loads": 4780,
   "hours": 0.18,
   "err": ""
  },
@@ -2035,7 +2050,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 43,
-  "loads": 4790,
+  "loads": 4791,
   "hours": 0.22,
   "err": ""
  },
@@ -2050,7 +2065,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 39,
-  "loads": 4798,
+  "loads": 4799,
   "hours": 0.21,
   "err": ""
  },
@@ -2065,7 +2080,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 47,
-  "loads": 4822,
+  "loads": 4823,
   "hours": 0.2,
   "err": ""
  },
@@ -2080,7 +2095,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 53,
-  "loads": 4812,
+  "loads": 4813,
   "hours": 0.21,
   "err": ""
  },
@@ -2110,7 +2125,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 583,
-  "loads": 5622,
+  "loads": 5623,
   "hours": 18.68,
   "err": ""
  },
@@ -2185,7 +2200,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 109,
-  "loads": 4966,
+  "loads": 4967,
   "hours": 0.37,
   "err": ""
  },
@@ -2200,7 +2215,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 89,
-  "loads": 4961,
+  "loads": 4962,
   "hours": 0.23,
   "err": ""
  },
@@ -2215,7 +2230,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 118,
-  "loads": 4956,
+  "loads": 4957,
   "hours": 0.43,
   "err": ""
  },
@@ -2230,7 +2245,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 99,
-  "loads": 4981,
+  "loads": 4982,
   "hours": 0.3,
   "err": ""
  },
@@ -2245,7 +2260,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 114,
-  "loads": 4984,
+  "loads": 4985,
   "hours": 0.51,
   "err": ""
  },
@@ -2260,7 +2275,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 104,
-  "loads": 4978,
+  "loads": 4979,
   "hours": 0.24,
   "err": ""
  },
@@ -2275,7 +2290,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 183,
-  "loads": 4978,
+  "loads": 4979,
   "hours": 0.64,
   "err": ""
  },
@@ -2290,7 +2305,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 246,
-  "loads": 4984,
+  "loads": 4985,
   "hours": 0.75,
   "err": ""
  },
@@ -2305,7 +2320,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 285,
-  "loads": 4990,
+  "loads": 4991,
   "hours": 0.78,
   "err": ""
  },
@@ -2320,7 +2335,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 341,
-  "loads": 4990,
+  "loads": 4991,
   "hours": 1.09,
   "err": ""
  },
@@ -2350,7 +2365,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 157,
-  "loads": 5221,
+  "loads": 5222,
   "hours": 0.9,
   "err": ""
  },
@@ -2365,7 +2380,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 110,
-  "loads": 5156,
+  "loads": 5157,
   "hours": 0.49,
   "err": ""
  },
@@ -2380,7 +2395,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 104,
-  "loads": 5150,
+  "loads": 5151,
   "hours": 0.48,
   "err": ""
  },
@@ -2455,7 +2470,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 257,
-  "loads": 6673,
+  "loads": 6674,
   "hours": 8.7,
   "err": ""
  },
@@ -2485,7 +2500,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 563,
-  "loads": 7030,
+  "loads": 7031,
   "hours": 26.89,
   "err": ""
  },
@@ -2500,7 +2515,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 509,
-  "loads": 10183,
+  "loads": 10186,
   "hours": 17.81,
   "err": ""
  },
@@ -2634,9 +2649,9 @@
   "desc": "",
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
-  "plays": 1151,
-  "loads": 11911,
-  "hours": 45.81,
+  "plays": 1152,
+  "loads": 11913,
+  "hours": 45.86,
   "err": ""
  },
  {
@@ -2650,7 +2665,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 288,
-  "loads": 2779,
+  "loads": 2780,
   "hours": 8.46,
   "err": ""
  },
@@ -2754,9 +2769,9 @@
   "desc": "",
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
-  "plays": 5035,
-  "loads": 5533,
-  "hours": 49.97,
+  "plays": 5036,
+  "loads": 5534,
+  "hours": 49.98,
   "err": ""
  },
  {
@@ -2815,7 +2830,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 795,
-  "loads": 11605,
+  "loads": 11614,
   "hours": 18.83,
   "err": ""
  },
@@ -2920,7 +2935,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 444,
-  "loads": 6632,
+  "loads": 6633,
   "hours": 16.47,
   "err": ""
  },
@@ -3040,7 +3055,7 @@
   "account": "crew82263",
   "project": "crew82263 · Untitled Folder",
   "plays": 2853,
-  "loads": 3446,
+  "loads": 3447,
   "hours": 38.44,
   "err": ""
  },
