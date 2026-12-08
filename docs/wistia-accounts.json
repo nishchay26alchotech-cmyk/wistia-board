@@ -15,7 +15,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 28561835060,
+    "used": 29037607624,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-16T23:59:59Z"
@@ -71,7 +71,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 106033094931,
+    "used": 106690991681,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-12T23:59:59Z"
@@ -85,13 +85,13 @@
  },
  {
   "label": "ClicksBotz_gituservijay",
-  "videos": 4,
-  "synced": "2026-12-04T17:13:23.643Z",
+  "videos": 5,
+  "synced": "2026-12-08T13:29:52.298Z",
   "account": {
    "id": 2427145,
    "url": "https://gituservijay.wistia.com",
    "name": "gituservijay",
-   "mediaCount": 3,
+   "mediaCount": 4,
    "videoLimit": null,
    "projectCount": 2,
    "channelCount": 0
@@ -99,16 +99,16 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 2106413802,
+    "used": 2412762074,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-30T23:59:59Z"
    },
    "storage": {
-    "used": 888001850,
+    "used": 1077421265,
     "limit": 25000000000
    },
-   "media": 3
+   "media": 4
   }
  },
  {
@@ -127,7 +127,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 1699214036,
+    "used": 1750642014,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-27T23:59:59Z"
@@ -155,7 +155,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 386657095,
+    "used": 413802334,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-30T23:59:59Z"
@@ -211,7 +211,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 6887725911,
+    "used": 7173224692,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-17T23:59:59Z"
@@ -239,7 +239,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 16892706326,
+    "used": 18395003497,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-09T23:59:59Z"
