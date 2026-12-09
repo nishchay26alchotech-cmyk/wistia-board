@@ -225,13 +225,13 @@
  },
  {
   "label": "zevora.work",
-  "videos": 34,
-  "synced": "2026-12-01T12:02:07.804Z",
+  "videos": 36,
+  "synced": "2026-12-09T00:14:56.715Z",
   "account": {
    "id": 2418945,
    "url": "https://zevora-work.wistia.com",
    "name": "zevora-work",
-   "mediaCount": 33,
+   "mediaCount": 35,
    "videoLimit": null,
    "projectCount": 2,
    "channelCount": 0
@@ -245,10 +245,10 @@
     "resets": "2026-12-09T23:59:59Z"
    },
    "storage": {
-    "used": 5587360095,
+    "used": 5682439870,
     "limit": 25000000000
    },
-   "media": 33
+   "media": 35
   }
  }
 ]
