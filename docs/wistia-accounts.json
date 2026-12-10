@@ -15,7 +15,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 29539392312,
+    "used": 30306761289,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-16T23:59:59Z"
@@ -71,7 +71,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 107540056251,
+    "used": 107924506474,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-12T23:59:59Z"
@@ -99,7 +99,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 3204902928,
+    "used": 10522765623,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-30T23:59:59Z"
@@ -127,7 +127,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 1803551328,
+    "used": 1808368987,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-27T23:59:59Z"
@@ -155,7 +155,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 457824471,
+    "used": 555626459,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-30T23:59:59Z"
@@ -211,7 +211,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 7503678596,
+    "used": 7734089335,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-17T23:59:59Z"
@@ -225,13 +225,13 @@
  },
  {
   "label": "zevora.work",
-  "videos": 37,
-  "synced": "2026-12-09T11:47:18.579Z",
+  "videos": 38,
+  "synced": "2026-12-10T16:26:15.242Z",
   "account": {
    "id": 2418945,
    "url": "https://zevora-work.wistia.com",
    "name": "zevora-work",
-   "mediaCount": 36,
+   "mediaCount": 37,
    "videoLimit": null,
    "projectCount": 2,
    "channelCount": 0
@@ -245,10 +245,10 @@
     "resets": "2027-01-09T23:59:59Z"
    },
    "storage": {
-    "used": 5688696085,
+    "used": 5712314426,
     "limit": 25000000000
    },
-   "media": 36
+   "media": 37
   }
  }
 ]
