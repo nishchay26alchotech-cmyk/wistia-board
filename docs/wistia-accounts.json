@@ -15,7 +15,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 30306761289,
+    "used": 31532833033,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-16T23:59:59Z"
@@ -71,7 +71,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 107924506474,
+    "used": 108536128740,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-12T23:59:59Z"
@@ -99,7 +99,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 10522765623,
+    "used": 18977723483,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-30T23:59:59Z"
@@ -127,7 +127,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 1808368987,
+    "used": 1840221687,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-27T23:59:59Z"
@@ -141,13 +141,13 @@
  },
  {
   "label": "loveneetrajj",
-  "videos": 2,
-  "synced": "2026-11-13T06:19:14.356Z",
+  "videos": 3,
+  "synced": "2026-12-11T08:08:46.377Z",
   "account": {
    "id": 2427150,
    "url": "https://loveneetrajj.wistia.com",
    "name": "loveneetrajj",
-   "mediaCount": 1,
+   "mediaCount": 2,
    "videoLimit": null,
    "projectCount": 2,
    "channelCount": 0
@@ -155,16 +155,16 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 555626459,
+    "used": 560619374,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-30T23:59:59Z"
    },
    "storage": {
-    "used": 292582656,
+    "used": 312364310,
     "limit": 25000000000
    },
-   "media": 1
+   "media": 2
   }
  },
  {
@@ -211,7 +211,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 7734089335,
+    "used": 7957451855,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-17T23:59:59Z"
@@ -239,7 +239,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 0,
+    "used": 4735628580,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2027-01-09T23:59:59Z"
