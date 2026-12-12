@@ -1,13 +1,13 @@
 [
  {
   "label": "velora1211",
-  "videos": 72,
-  "synced": "2026-10-31T12:56:12.351Z",
+  "videos": 73,
+  "synced": "2026-12-12T16:15:18.866Z",
   "account": {
    "id": 2388322,
    "url": "https://velora1211.wistia.com",
    "name": "velora1211",
-   "mediaCount": 71,
+   "mediaCount": 72,
    "videoLimit": null,
    "projectCount": 4,
    "channelCount": 0
@@ -15,16 +15,16 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 31532833033,
+    "used": 32447873410,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-16T23:59:59Z"
    },
    "storage": {
-    "used": 18874247716,
+    "used": 19725400655,
     "limit": 25000000000
    },
-   "media": 71
+   "media": 72
   }
  },
  {
@@ -71,7 +71,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 108536128740,
+    "used": 109309366166,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-12T23:59:59Z"
@@ -99,7 +99,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 18977723483,
+    "used": 22482604956,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-30T23:59:59Z"
@@ -127,7 +127,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 1840221687,
+    "used": 1958850755,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-27T23:59:59Z"
@@ -155,7 +155,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 560619374,
+    "used": 646538975,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-30T23:59:59Z"
@@ -211,7 +211,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 7957451855,
+    "used": 8132930873,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-17T23:59:59Z"
@@ -239,7 +239,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 4735628580,
+    "used": 10289058135,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2027-01-09T23:59:59Z"
