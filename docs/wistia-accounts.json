@@ -15,7 +15,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 49011210201,
+    "used": 51782553272,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-16T23:59:59Z"
@@ -57,13 +57,13 @@
  },
  {
   "label": "vjtechlabb",
-  "videos": 9,
-  "synced": "2026-12-16T03:20:08.826Z",
+  "videos": 17,
+  "synced": "2026-12-16T14:40:52.209Z",
   "account": {
    "id": 2431721,
    "url": "https://vjtechlabb.wistia.com",
    "name": "vjtechlabb",
-   "mediaCount": 8,
+   "mediaCount": 16,
    "videoLimit": null,
    "projectCount": 2,
    "channelCount": 0
@@ -71,16 +71,16 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 507516385,
+    "used": 1376088708,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2027-01-12T23:59:59Z"
    },
    "storage": {
-    "used": 1625576437,
+    "used": 2935532843,
     "limit": 25000000000
    },
-   "media": 8
+   "media": 16
   }
  },
  {
@@ -99,7 +99,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 27721615147,
+    "used": 28157919647,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-30T23:59:59Z"
@@ -127,7 +127,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 2101626540,
+    "used": 2148461315,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-27T23:59:59Z"
@@ -141,13 +141,13 @@
  },
  {
   "label": "loveneetrajj",
-  "videos": 3,
-  "synced": "2026-12-11T08:08:46.377Z",
+  "videos": 4,
+  "synced": "2026-12-16T14:40:52.209Z",
   "account": {
    "id": 2427150,
    "url": "https://loveneetrajj.wistia.com",
    "name": "loveneetrajj",
-   "mediaCount": 2,
+   "mediaCount": 3,
    "videoLimit": null,
    "projectCount": 2,
    "channelCount": 0
@@ -155,16 +155,16 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 737132491,
+    "used": 752655737,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-30T23:59:59Z"
    },
    "storage": {
-    "used": 312364310,
+    "used": 517318999,
     "limit": 25000000000
    },
-   "media": 2
+   "media": 3
   }
  },
  {
@@ -183,7 +183,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 67881315,
+    "used": 263014536,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-27T23:59:59Z"
@@ -211,7 +211,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 8868569965,
+    "used": 9096042710,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-17T23:59:59Z"
@@ -239,7 +239,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 33331574963,
+    "used": 35219654475,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2027-01-09T23:59:59Z"
