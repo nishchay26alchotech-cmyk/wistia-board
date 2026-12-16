@@ -1,13 +1,13 @@
 [
  {
   "label": "velora1211",
-  "videos": 73,
-  "synced": "2026-12-12T16:15:18.866Z",
+  "videos": 74,
+  "synced": "2026-12-16T03:20:08.826Z",
   "account": {
    "id": 2388322,
    "url": "https://velora1211.wistia.com",
    "name": "velora1211",
-   "mediaCount": 72,
+   "mediaCount": 73,
    "videoLimit": null,
    "projectCount": 4,
    "channelCount": 0
@@ -21,10 +21,10 @@
     "resets": "2026-12-16T23:59:59Z"
    },
    "storage": {
-    "used": 19725400655,
+    "used": 20208097209,
     "limit": 25000000000
    },
-   "media": 72
+   "media": 73
   }
  },
  {
@@ -57,13 +57,13 @@
  },
  {
   "label": "vjtechlabb",
-  "videos": 8,
-  "synced": "2026-11-30T10:05:18.895Z",
+  "videos": 9,
+  "synced": "2026-12-16T03:20:08.826Z",
   "account": {
    "id": 2431721,
    "url": "https://vjtechlabb.wistia.com",
    "name": "vjtechlabb",
-   "mediaCount": 7,
+   "mediaCount": 8,
    "videoLimit": null,
    "projectCount": 2,
    "channelCount": 0
@@ -77,10 +77,10 @@
     "resets": "2027-01-12T23:59:59Z"
    },
    "storage": {
-    "used": 1540764246,
+    "used": 1625576437,
     "limit": 25000000000
    },
-   "media": 7
+   "media": 8
   }
  },
  {
@@ -225,13 +225,13 @@
  },
  {
   "label": "zevora.work",
-  "videos": 38,
-  "synced": "2026-12-10T16:26:15.242Z",
+  "videos": 39,
+  "synced": "2026-12-16T03:20:08.826Z",
   "account": {
    "id": 2418945,
    "url": "https://zevora-work.wistia.com",
    "name": "zevora-work",
-   "mediaCount": 37,
+   "mediaCount": 38,
    "videoLimit": null,
    "projectCount": 2,
    "channelCount": 0
@@ -245,10 +245,10 @@
     "resets": "2027-01-09T23:59:59Z"
    },
    "storage": {
-    "used": 5712314426,
+    "used": 5787683879,
     "limit": 25000000000
    },
-   "media": 37
+   "media": 38
   }
  }
 ]
