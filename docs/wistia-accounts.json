@@ -57,13 +57,13 @@
  },
  {
   "label": "vjtechlabb",
-  "videos": 17,
-  "synced": "2026-12-16T14:40:52.209Z",
+  "videos": 18,
+  "synced": "2026-12-17T09:02:53.485Z",
   "account": {
    "id": 2431721,
    "url": "https://vjtechlabb.wistia.com",
    "name": "vjtechlabb",
-   "mediaCount": 16,
+   "mediaCount": 17,
    "videoLimit": null,
    "projectCount": 2,
    "channelCount": 0
@@ -71,16 +71,16 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 1376088708,
+    "used": 8300740755,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2027-01-12T23:59:59Z"
    },
    "storage": {
-    "used": 2935532843,
+    "used": 3245313409,
     "limit": 25000000000
    },
-   "media": 16
+   "media": 17
   }
  },
  {
@@ -99,7 +99,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 28157919647,
+    "used": 28633853773,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-30T23:59:59Z"
@@ -127,7 +127,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 2148461315,
+    "used": 2148954138,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-27T23:59:59Z"
@@ -155,7 +155,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 752655737,
+    "used": 939822345,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-30T23:59:59Z"
@@ -183,7 +183,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 263014536,
+    "used": 316364359,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-27T23:59:59Z"
@@ -211,7 +211,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 9096042710,
+    "used": 9239557417,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-17T23:59:59Z"
@@ -239,7 +239,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 35219654475,
+    "used": 36833883922,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2027-01-09T23:59:59Z"
