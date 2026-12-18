@@ -15,7 +15,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 0,
+    "used": 618584992,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2027-01-16T23:59:59Z"
@@ -71,7 +71,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 8300740755,
+    "used": 13274382783,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2027-01-12T23:59:59Z"
@@ -99,7 +99,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 28633853773,
+    "used": 29108368440,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-30T23:59:59Z"
@@ -127,7 +127,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 2148954138,
+    "used": 2177735692,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-27T23:59:59Z"
@@ -155,7 +155,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 939822345,
+    "used": 1303286445,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-30T23:59:59Z"
@@ -169,13 +169,13 @@
  },
  {
   "label": "imsquad.26",
-  "videos": 2,
-  "synced": "2026-12-15T07:49:47.989Z",
+  "videos": 3,
+  "synced": "2026-12-18T09:54:23.860Z",
   "account": {
    "id": 2425792,
    "url": "https://imsquad-26.wistia.com",
    "name": "imsquad-26",
-   "mediaCount": 1,
+   "mediaCount": 2,
    "videoLimit": null,
    "projectCount": 2,
    "channelCount": 0
@@ -183,16 +183,16 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 316364359,
+    "used": 629630462,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-27T23:59:59Z"
    },
    "storage": {
-    "used": 76636074,
+    "used": 552944936,
     "limit": 25000000000
    },
-   "media": 1
+   "media": 2
   }
  },
  {
@@ -239,7 +239,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 36833883922,
+    "used": 38587826223,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2027-01-09T23:59:59Z"
