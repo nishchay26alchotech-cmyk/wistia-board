@@ -141,13 +141,13 @@
  },
  {
   "label": "loveneetrajj",
-  "videos": 5,
-  "synced": "2026-12-17T15:55:44.623Z",
+  "videos": 6,
+  "synced": "2026-12-18T15:59:36.902Z",
   "account": {
    "id": 2427150,
    "url": "https://loveneetrajj.wistia.com",
    "name": "loveneetrajj",
-   "mediaCount": 4,
+   "mediaCount": 5,
    "videoLimit": null,
    "projectCount": 2,
    "channelCount": 0
@@ -161,10 +161,10 @@
     "resets": "2026-12-30T23:59:59Z"
    },
    "storage": {
-    "used": 723105873,
+    "used": 844632851,
     "limit": 25000000000
    },
-   "media": 4
+   "media": 5
   }
  },
  {
