@@ -113,13 +113,13 @@
  },
  {
   "label": "dannie.ade626",
-  "videos": 4,
-  "synced": "2026-11-23T23:03:59.691Z",
+  "videos": 7,
+  "synced": "2026-12-21T14:24:58.900Z",
   "account": {
    "id": 2425758,
    "url": "https://dannie-ade626.wistia.com",
    "name": "dannie-ade626",
-   "mediaCount": 3,
+   "mediaCount": 6,
    "videoLimit": null,
    "projectCount": 2,
    "channelCount": 0
@@ -133,10 +133,10 @@
     "resets": "2026-12-27T23:59:59Z"
    },
    "storage": {
-    "used": 734843029,
+    "used": 1412137041,
     "limit": 25000000000
    },
-   "media": 3
+   "media": 6
   }
  },
  {
