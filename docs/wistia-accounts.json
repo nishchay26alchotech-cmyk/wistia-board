@@ -15,7 +15,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 3630028292,
+    "used": 5543385805,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2027-01-16T23:59:59Z"
@@ -71,7 +71,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 19017262282,
+    "used": 19789217081,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2027-01-12T23:59:59Z"
@@ -99,7 +99,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 30267095564,
+    "used": 30837238287,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-30T23:59:59Z"
@@ -127,7 +127,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 9212613648,
+    "used": 15811488787,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-27T23:59:59Z"
@@ -155,7 +155,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 5194687772,
+    "used": 5761305682,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-30T23:59:59Z"
@@ -183,7 +183,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 2943199278,
+    "used": 4602696325,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-27T23:59:59Z"
@@ -211,7 +211,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 999373101,
+    "used": 1167908471,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2027-01-17T23:59:59Z"
@@ -239,7 +239,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 41111842432,
+    "used": 41513335842,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2027-01-09T23:59:59Z"
