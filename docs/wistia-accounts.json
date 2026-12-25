@@ -169,13 +169,13 @@
  },
  {
   "label": "imsquad.26",
-  "videos": 5,
-  "synced": "2026-12-22T17:47:15.392Z",
+  "videos": 7,
+  "synced": "2026-12-25T16:06:20.057Z",
   "account": {
    "id": 2425792,
    "url": "https://imsquad-26.wistia.com",
    "name": "imsquad-26",
-   "mediaCount": 4,
+   "mediaCount": 6,
    "videoLimit": null,
    "projectCount": 2,
    "channelCount": 0
@@ -189,10 +189,10 @@
     "resets": "2026-12-27T23:59:59Z"
    },
    "storage": {
-    "used": 1233336002,
+    "used": 1490000221,
     "limit": 25000000000
    },
-   "media": 4
+   "media": 6
   }
  },
  {
