@@ -15,7 +15,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 9165890254,
+    "used": 10008195079,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2027-01-16T23:59:59Z"
@@ -43,7 +43,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 16942,
+    "used": 14420645,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2027-01-06T23:59:59Z"
@@ -57,13 +57,13 @@
  },
  {
   "label": "vjtechlabb",
-  "videos": 19,
-  "synced": "2026-12-29T08:56:47.113Z",
+  "videos": 20,
+  "synced": "2026-12-30T11:00:27.425Z",
   "account": {
    "id": 2431721,
    "url": "https://vjtechlabb.wistia.com",
    "name": "vjtechlabb",
-   "mediaCount": 18,
+   "mediaCount": 19,
    "videoLimit": null,
    "projectCount": 2,
    "channelCount": 0
@@ -71,16 +71,16 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 22275902291,
+    "used": 26759397406,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2027-01-12T23:59:59Z"
    },
    "storage": {
-    "used": 3314409784,
+    "used": 3383509405,
     "limit": 25000000000
    },
-   "media": 18
+   "media": 19
   }
  },
  {
@@ -99,7 +99,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 32390729995,
+    "used": 32592888993,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-30T23:59:59Z"
@@ -127,7 +127,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 1451490455,
+    "used": 2088603427,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2027-01-27T23:59:59Z"
@@ -155,7 +155,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 6771520778,
+    "used": 6947857014,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2026-12-30T23:59:59Z"
@@ -183,7 +183,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 13954824651,
+    "used": 25998593567,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2027-01-27T23:59:59Z"
@@ -211,7 +211,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 2076168298,
+    "used": 2611304621,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2027-01-17T23:59:59Z"
@@ -239,7 +239,7 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 43714477031,
+    "used": 44407670575,
     "limit": 200000000000,
     "period": "monthly",
     "resets": "2027-01-09T23:59:59Z"
