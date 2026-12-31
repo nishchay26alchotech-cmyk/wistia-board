@@ -85,13 +85,13 @@
  },
  {
   "label": "ClicksBotz_gituservijay",
-  "videos": 6,
-  "synced": "2026-12-09T11:47:18.579Z",
+  "videos": 7,
+  "synced": "2026-12-31T15:04:46.680Z",
   "account": {
    "id": 2427145,
    "url": "https://gituservijay.wistia.com",
    "name": "gituservijay",
-   "mediaCount": 5,
+   "mediaCount": 6,
    "videoLimit": null,
    "projectCount": 2,
    "channelCount": 0
@@ -105,10 +105,10 @@
     "resets": "2027-01-30T23:59:59Z"
    },
    "storage": {
-    "used": 1565210575,
+    "used": 1633724682,
     "limit": 25000000000
    },
-   "media": 5
+   "media": 6
   }
  },
  {
