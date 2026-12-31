@@ -99,10 +99,10 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 32592888993,
+    "used": 0,
     "limit": 200000000000,
     "period": "monthly",
-    "resets": "2026-12-30T23:59:59Z"
+    "resets": "2027-01-30T23:59:59Z"
    },
    "storage": {
     "used": 1565210575,
@@ -155,10 +155,10 @@
   "usage": {
    "plan": "Free Plan",
    "bandwidth": {
-    "used": 6947857014,
+    "used": 0,
     "limit": 200000000000,
     "period": "monthly",
-    "resets": "2026-12-30T23:59:59Z"
+    "resets": "2027-01-30T23:59:59Z"
    },
    "storage": {
     "used": 844632851,
